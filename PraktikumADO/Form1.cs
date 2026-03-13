@@ -96,3 +96,4 @@ namespace PraktikumADO
 // commit ke-7: Implementasi logika tombol Update untuk mengupdate nama mahasiswa dengan NIM tertentu
 // commit ke-8: Menambahkan penanganan error (try-catch) pada fungsi koneksi
 // commit ke-9: Menambahkan pesan sukses dan error pada setiap operasi database
+// commit ke-10: Menambahkan komentar pada setiap fungsi untuk menjelaskan logika yang digunakan
