@@ -93,3 +93,4 @@ namespace PraktikumADO
 // commit ke-4: Implementasi logika tombol Connect untuk tes koneksi database
 // commit ke-5: Implementasi logika tombol Hitung Mhs untuk menghitung jumlah mahasiswa
 // commit ke-6: Implementasi logika tombol Hitung MK untuk menghitung jumlah mata kuliah
+// commit ke-7: Implementasi logika tombol Update untuk mengupdate nama mahasiswa dengan NIM tertentu
