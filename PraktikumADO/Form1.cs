@@ -97,3 +97,4 @@ namespace PraktikumADO
 // commit ke-8: Menambahkan penanganan error (try-catch) pada fungsi koneksi
 // commit ke-9: Menambahkan pesan sukses dan error pada setiap operasi database
 // commit ke-10: Menambahkan komentar pada setiap fungsi untuk menjelaskan logika yang digunakan
+// commit ke-11: Refactor kode untuk mengurangi duplikasi pada fungsi koneksi database
