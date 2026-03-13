@@ -92,3 +92,4 @@ namespace PraktikumADO
 // Commit ke-3: Menambahkan namespace SqlClient dan variabel koneksi database
 // commit ke-4: Implementasi logika tombol Connect untuk tes koneksi database
 // commit ke-5: Implementasi logika tombol Hitung Mhs untuk menghitung jumlah mahasiswa
+// commit ke-6: Implementasi logika tombol Hitung MK untuk menghitung jumlah mata kuliah
