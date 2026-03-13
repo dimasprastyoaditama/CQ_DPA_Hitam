@@ -99,3 +99,4 @@ namespace PraktikumADO
 // commit ke-10: Menambahkan komentar pada setiap fungsi untuk menjelaskan logika yang digunakan
 // commit ke-11: Refactor kode untuk mengurangi duplikasi pada fungsi koneksi database
 // commit ke-12: Menambahkan fitur untuk menampilkan data mahasiswa dan mata kuliah dalam DataGridView
+// commit ke-13: Menambahkan fitur untuk menambahkan data mahasiswa dan mata kuliah baru melalui form input
