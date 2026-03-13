@@ -87,3 +87,5 @@ namespace PraktikumADO
         }
     }
 }
+
+// Commit ke-2: Menambahkan logika database
