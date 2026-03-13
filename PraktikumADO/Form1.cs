@@ -90,3 +90,4 @@ namespace PraktikumADO
 
 // Commit ke-2: Menambahkan logika database
 // Commit ke-3: Menambahkan namespace SqlClient dan variabel koneksi database
+// commit ke-4: Implementasi logika tombol Connect untuk tes koneksi database
